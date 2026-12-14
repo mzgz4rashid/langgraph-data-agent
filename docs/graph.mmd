@@ -1,0 +1,5 @@
+graph TD;
+  START([__start__]) --> llm;
+  llm -. tool_calls .-> tools;
+  tools --> llm;
+  llm -. no tool_calls .-> END([__end__]);
